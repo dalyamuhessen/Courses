@@ -1,0 +1,41 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{% static 'css/destroy.css'%}">
+    <title>Delete a Course</title>
+</head>
+
+<body>
+    <div class="card">
+        <h2>Are you sure you want to delete the following course?</h2>
+        <div class="detail">
+            <span>Name:</span>
+            <span>{{course.name}}</span>
+        </div>
+        <div class="detail">
+            <span>Description</span>
+            <span>
+                {% if course.description %}
+                {{ course.description.content }}
+                {% else %}
+                —
+                {% endif %}
+
+            </span>
+        </div>
+        <div class="actions">
+            <a href="/" class="btn-no">No</a>
+            <form action="/courses/destroy/{{course.id}}/delete" method="POST">
+              {% csrf_token  %}
+              <button type="submit" class="btn-yes"> Yes! I want to delete this </button>
+
+            </form>
+        </div>
+    </div>
+</body>
+
+</html>

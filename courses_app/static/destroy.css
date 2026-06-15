@@ -1,0 +1,67 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+.card {
+  background: white;
+  border-radius: 8px;
+  padding: 36px 40px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.15);
+  max-width: 480px;
+  width: 100%;
+}
+h2 {
+  font-size: 18px;
+  margin-bottom: 20px;
+  color: #222;
+}
+.detail {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+.detail span:first-child {
+  font-weight: bold;
+  color: #555;
+  width: 90px;
+}
+.actions {
+  margin-top: 28px;
+  display: flex;
+  gap: 14px;
+}
+.btn-no {
+  background: #e0e0e0;
+  color: #333;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  text-decoration: none;
+}
+.btn-no:hover {
+  background: #c8c8c8;
+}
+.btn-yes {
+  background: #c0392b;
+  color: white;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+}
+.btn-yes:hover {
+  background: #a93226;
+}
